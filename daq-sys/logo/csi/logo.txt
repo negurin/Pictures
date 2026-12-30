@@ -1,0 +1,16 @@
+CSI-VACS
+Система управления вакуумом комплекса разделения изотопов
+
+CSI-VACS Copyright (c) 2023-2024 DaqGroup daqgroup@mail.ru
+
+CRW-DAQ
+Data acquisition, process control and analysis system
+
+===============================
+FONTS:
+Name:        PT Sans / Size: 18
+Description: PT Root UI Bold / Size: 11
+Copyright:   PT Root UI VF Medium / Size: 10
+
+CRW-DAQ:     PT Sans / Size: 12
+Description: PT Root UI VF Medium (PT Root UI Bold) / Size: 10

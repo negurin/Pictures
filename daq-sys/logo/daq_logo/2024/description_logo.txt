@@ -1,0 +1,20 @@
+DAQ-NAME
+Описание Daq-Name системы
+
+DAQ-NAME Copyright (c) 2023-2024 DaqGroup daqgroup@mail.ru
+
+CRW-DAQ
+Data acquisition, process control and analysis system
+
+===============================
+FONTS:
+Name:        PT Sans Bold / Size: 18
+Description: PT Root UI Bold / Size: 11
+Copyright:   PT Root UI VF Medium / Size: 10
+
+CRW-DAQ:     PT Sans Bold / Size: 12
+Description: PT Root UI VF Medium (PT Root UI Bold) / Size: 10
+===============================
+COLOR:
+Font color: RGB=(60,60,60),    HTML=(3C3C3C)
+Back color: RGB=(195,195,195), HTML=(C3C3C3)
